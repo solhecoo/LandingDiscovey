@@ -1,0 +1,72 @@
+.stats {
+  position: relative;
+  color: #fff;
+  padding-block: clamp(3rem, 7vw, 5rem);
+  overflow: hidden;
+}
+
+.stats-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.stats-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(15, 118, 110, 0.88) 0%,
+    rgba(11, 93, 86, 0.92) 100%
+  );
+}
+
+[data-theme='dark'] .stats-overlay {
+  background: linear-gradient(
+    135deg,
+    rgba(14, 17, 16, 0.88) 0%,
+    rgba(14, 17, 16, 0.92) 100%
+  );
+}
+
+[data-theme='dark'] .stats {
+  color: #ecefea;
+}
+
+.stats-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  position: relative;
+}
+
+.stat-value {
+  font-size: clamp(2.2rem, 5vw, 3rem);
+  font-weight: 750;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+.stat-bar {
+  height: 2px;
+  margin-top: 0.6rem;
+  border-radius: 999px;
+  background: currentColor;
+  opacity: 0.3;
+  transform-origin: left;
+}
